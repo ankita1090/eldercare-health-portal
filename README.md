@@ -54,9 +54,9 @@ uvicorn main:app --reload --port 8001
 cd frontend
 npm install
 copy .env.example .env
-# macOS/Linux: cp .env.example .env
+#macOS/Linux: cp .env.example .env
 
-# Set VITE_API_URL=http://localhost:8001/api inside frontend/.env
+#Set VITE_API_URL=http://localhost:8001/api inside frontend/.env
 npm run dev
 
 
