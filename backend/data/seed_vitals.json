@@ -1,0 +1,35 @@
+[
+  {
+    "readingId": "vit_101",
+    "userId": "usr_elder_01",
+    "device": "Fitbit Charge 6",
+    "timestamp": "2026-12-13T08:00:00Z",
+    "heartRateBpm": 72,
+    "spo2Percent": 98,
+    "steps": 1240,
+    "sleepHours": 7.2,
+    "status": "NORMAL"
+  },
+  {
+    "readingId": "vit_102",
+    "userId": "usr_elder_01",
+    "device": "Fitbit Charge 6",
+    "timestamp": "2026-12-13T12:30:00Z",
+    "heartRateBpm": 108,
+    "spo2Percent": 93,
+    "steps": 2150,
+    "sleepHours": 7.2,
+    "status": "WARNING"
+  },
+  {
+    "readingId": "vit_103",
+    "userId": "usr_elder_01",
+    "device": "Fitbit Charge 6",
+    "timestamp": "2026-12-13T16:45:00Z",
+    "heartRateBpm": 76,
+    "spo2Percent": 97,
+    "steps": 3420,
+    "sleepHours": 7.2,
+    "status": "NORMAL"
+  }
+]
