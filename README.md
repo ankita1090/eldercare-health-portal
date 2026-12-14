@@ -37,14 +37,14 @@ Always copy .env.example to .env locally and never commit .env or secret keys.
 
 cd backend
 python -m venv venv
-# Windows:
+#Windows:
 venv\Scripts\activate
-# macOS/Linux:
-# source venv/bin/activate
+#macOS/Linux:
+#source venv/bin/activate
 
 pip install -r requirements.txt
 copy .env.example .env
-# macOS/Linux: cp .env.example .env
+#macOS/Linux: cp .env.example .env
 
 uvicorn main:app --reload --port 8001
 
