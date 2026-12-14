@@ -1,8 +1,8 @@
-ElderCare Health & Vitals Portal
+# ElderCare Health & Vitals Portal
 
 End-to-end prototype for elderly health monitoring, abnormal vitals alerting, emergency SOS triggering, and home nurse visit scheduling.
 
-Tech Stack
+# Tech Stack
 
 Frontend: React (Vite), React Router, Vanilla CSS (high-contrast elderly-accessible UI)
 
@@ -10,7 +10,7 @@ Backend: Python, FastAPI, SQLite, PyJWT, Passlib/bcrypt
 
 Database: SQLite (eldercare.db, auto-initialized and seeded on startup)
 
-Project Structure
+# Project Structure
 
 ├── backend/
 │   ├── data/seed_vitals.json
